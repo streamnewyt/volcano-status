@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-21T14:01:59.903Z",
+  "lastUpdated": "2026-11-23T17:08:23.325Z",
   "volcanoes": {
     "Popocatépetl": {
       "alert": {
@@ -10,12 +10,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Erupção moderada com desgaseificação contínua, emissões de cinzas e explosões estrombolianas ocasionais lançando fragmentos incandescentes nas encostas superiores.",
-        "en": "Moderate eruption with continuous degassing, ash emissions, and occasional Strombolian explosions launching incandescent fragments onto the upper slopes.",
-        "es": "Erupción moderada con desgasificación continua, emisiones de ceniza y explosiones estrombolianas ocasionales que lanzan fragmentos incandescentes en laderas superiores.",
-        "id": "Erupsi sedang dengan pelepasan gas berkelanjutan, emisi abu, dan ledakan Strombolian sesekali yang melontarkan fragmen pijar ke lereng atas."
+        "pt-br": "Atividade explosiva moderada com emissões contínuas de vapor de água, gases vulcânicos e cinzas, acompanhada de tremores vulcânicos e tremores harmônicos.",
+        "en": "Moderate explosive activity with continuous emissions of water vapor, volcanic gases, and ash, accompanied by volcanic tremors and harmonic tremors.",
+        "es": "Actividad explosiva moderada con emisiones continuas de vapor de agua, gases volcánicos y cenizas, acompañada de temblores volcánicos y armónicos.",
+        "id": "Aktivitas eksplosif sedang dengan emisi uap air, gas vulkanik, dan abu secara terus-menerus, disertai tremor vulkanik dan tremor harmonik."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "CENAPRED"
     },
     "Kilauea": {
@@ -27,29 +27,29 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Atividade eruptiva concentrada na caldeira cume com emissões de gás vulcânico e episódios efusivos intermitentes no interior da cratera Halemaʻumaʻu.",
-        "en": "Eruptive activity concentrated in summit caldera with volcanic gas emissions and intermittent effusive episodes inside Halemaʻumaʻu crater.",
-        "es": "Actividad eruptiva concentrada en la caldera cumbre con emisiones de gas volcánico y episodios efusivos intermitentes dentro del cráter Halemaʻumaʻu.",
-        "id": "Aktivitas erupsi terkonsentrasi di kaldera puncak dengan emisi gas vulkanik dan episode efusif intermiten di dalam kawah Halemaʻumaʻu."
+        "pt-br": "Intensa desgaseificação no cume e sismicidade variável. Sem emissão ativa de lava na superfície no momento, mantendo-se sob agitação vulcânica residual.",
+        "en": "Intense summit degassing and variable seismicity. No active surface lava flow at present, remaining under residual volcanic unrest.",
+        "es": "Intensa desgasificación en la cumbre y sismicidad variable. Sin emisión activa de lava en la superficie en este momento, manteniendo agitación volcánica residual.",
+        "id": "Pelepasan gas yang intens di puncak dan seismisitas yang bervariasi. Tidak ada aliran lava aktif di permukaan saat ini, tetap dalam kegelisahan vulkanik."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "USGS"
     },
     "Fuego": {
       "alert": {
-        "pt-br": "LARANJA",
-        "en": "ORANGE",
-        "es": "NARANJA",
-        "id": "SIAGA"
+        "pt-br": "AMARELO",
+        "en": "YELLOW",
+        "es": "AMARILLO",
+        "id": "WASPADA"
       },
-      "color": "#e67e22",
+      "color": "#f1c40f",
       "status": {
-        "pt-br": "Atividade explosiva estromboliana persistente gerando plumas de cinza, avalanches incandescente e fluxos de lava ativos em barrancas principais.",
-        "en": "Persistent Strombolian explosive activity generating ash plumes, incandescent avalanches, and active lava flows in main ravines.",
-        "es": "Actividad explosiva estromboliana persistente generando plumas de ceniza, avalanchas incandescentes y flujos de lava activos en barrancas principales.",
-        "id": "Aktivitas eksplosif Strombolian persisten menghasilkan kolom abu, longsoran pijar, dan aliran lava aktif di jurang utama."
+        "pt-br": "Explosões estrombolianas fracas a moderadas gerando plumas de cinza diárias, incandescência noturna no crater e pequenos fluxos de blocos nos flancos.",
+        "en": "Weak to moderate Strombolian explosions generating daily ash plumes, nighttime crater incandescence, and minor block avalanches down the flanks.",
+        "es": "Explosiones estrombolianas débiles a moderadas que generan plumas de ceniza diarias, incandescencia nocturna en el cráter y avalanchas de bloques en los flancos.",
+        "id": "Erupsi Strombolian lemah hingga sedang menghasilkan kolom abu harian, inkandesensi kawah pada malam hari, dan guguran lava kecil di lereng."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "INSIVUMEH"
     },
     "Poas": {
@@ -61,13 +61,13 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação hidrotermal vigorosa e explosões freáticas ocasionais na cratera principal com emissões de dióxido de enxofre e plumas de vapor.",
-        "en": "Vigorous hydrothermal degassing and occasional phreatic explosions in main crater with sulfur dioxide emissions and steam plumes.",
-        "es": "Desgasificación hidrotermal vigorosa y explosiones freáticas ocasionales en el cráter principal con emisiones de dióxido de azufre y plumas de vapor.",
-        "id": "Pelepasan gas hidrotermal yang kuat dan ledakan freatik sesekali di kawah utama dengan emisi sulfur dioksida dan uap air."
+        "pt-br": "Desgaseificação hidrotermal vigorosa com emissões frequentes de dióxido de enxofre (SO2) e pequenas erupções freáticas intermitentes na lagoa da cratera.",
+        "en": "Vigorous hydrothermal degassing with frequent sulfur dioxide (SO2) emissions and intermittent small phreatic eruptions in the crater lake.",
+        "es": "Vigorosa desgasificación hidrotermal con emisiones frecuentes de dióxido de azufre (SO2) y pequeñas erupciones freáticas intermitentes en la laguna del cráter.",
+        "id": "Pelepasan gas hidrotermal yang kuat dengan emisi belerang dioksida (SO2) yang sering dan erupsi freatik kecil intermiten di danau kawah."
       },
-      "report_date": "19/11/2026",
-      "source": "Smithsonian / OVSICORI"
+      "report_date": "22/11/2026",
+      "source": "OVSICORI-UNA"
     },
     "Etna": {
       "alert": {
@@ -78,12 +78,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Atividade estromboliana variável nas crateras do cume acompanhada por desgaseificação constante e escoamento efusivo episódico de lava intra-crateras.",
-        "en": "Variable Strombolian activity at summit craters accompanied by constant degassing and episodic intra-crater effusive lava outflow.",
-        "es": "Actividad estromboliana variable en cráteres de la cumbre acompañada de desgasificación constante y derrame efusivo episódico de lava intracráter.",
-        "id": "Aktivitas Strombolian bervariasi di kawah puncak disertai pelepasan gas konstan dan aliran lava efusif episodik di dalam kawah."
+        "pt-br": "Atividade explosiva estromboliana nas crateras do cume com episódios esporádicos de emissão de cinzas e variação contínua na amplitude do tremor vulcânico.",
+        "en": "Strombolian explosive activity at the summit craters with sporadic ash emission episodes and continuous fluctuation in volcanic tremor amplitude.",
+        "es": "Actividad explosiva estromboliana en los cráteres cumbre con episodios esporádicos de emisión de ceniza y fluctuación continua en la amplitud del temblor volcánico.",
+        "id": "Aktivitas eksplosif Strombolian di kawah puncak dengan episode emisi abu sporadis dan fluktuasi berkelanjutan pada amplitudo tremor vulkanik."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "INGV"
     },
     "Stromboli": {
@@ -95,12 +95,12 @@
       },
       "color": "#e67e22",
       "status": {
-        "pt-br": "Atividade explosiva estromboliana contínua em múltiplos bocas crateriais com derrames efusivos ocasionais de lava ao longo da Sciara del Fuoco.",
-        "en": "Continuous Strombolian explosive activity at multiple crater vents with occasional effusive lava flows along Sciara del Fuoco.",
-        "es": "Actividad explosiva estromboliana continua en múltiples bocas con derrames efusivos ocasionales de lava a lo largo de la Sciara del Fuoco.",
-        "id": "Aktivitas eksplosif Strombolian terus-menerus di beberapa lubang kawah dengan aliran lava efusif sesekali di sepanjang Sciara del Fuoco."
+        "pt-br": "Atividade estromboliana persistente de média a alta intensidade, acompanhada por ocasionais fluxos de lava ativos ao longo da ravina Sciara del Fuoco.",
+        "en": "Persistent medium-to-high intensity Strombolian activity accompanied by occasional active lava flows spilling along the Sciara del Fuoco ravine.",
+        "es": "Actividad estromboliana persistente de intensidad media a alta, acompañada por ocasionales flujos de lava activos a lo largo de la Sciara del Fuoco.",
+        "id": "Aktivitas Strombolian persisten berintensitas sedang hingga tinggi disertai aliran lava aktif sporadis di sepanjang lereng Sciara del Fuoco."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "INGV"
     },
     "Cumbre Vieja": {
@@ -112,12 +112,12 @@
       },
       "color": "#2ecc71",
       "status": {
-        "pt-br": "Estado calmo pós-erupção com desgaseificação residual de baixa energia e sismicidade de fundo dentro dos níveis normais de base.",
-        "en": "Dormant post-eruptive state with residual low-energy degassing and background seismicity within baseline levels.",
-        "es": "Estado de calma posterior a la erupción con desgasificación residual de baja energía y sismicidad de fondo en niveles normales.",
-        "id": "Kondisi tenang pasca-erupsi dengan pelepasan gas sisa berenergi rendah dan seismisitas latar belakang dalam tingkat normal."
+        "pt-br": "Fase de repouso pós-eruptivo. Sismicidade de fundo fraca e desgaseificação residual difusa monitorada no campo vulcânico sem sinal de reativação magmática.",
+        "en": "Post-eruptive restful state. Weak background seismicity and low residual diffuse degassing monitored across the volcanic field with no signs of magmatic reactivation.",
+        "es": "Estado de reposo post-eruptivo. Sismicidad de fondo débil y desgasificación residual difusa monitoreada en el campo volcánico sin signos de reactivación magmática.",
+        "id": "Fase istirahat pasca-erupsi. Seismisitas latar belakang lemah dan pelepasan gas difus sisa dipantau tanpa tanda-tanda reaktivasi magmatik."
       },
-      "report_date": "18/11/2026",
+      "report_date": "22/11/2026",
       "source": "IGN"
     },
     "Aso": {
@@ -129,12 +129,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação vulcânica contínua e micro-tremores frequentes na cratera Nakadake No. 1 com restrição de acesso ao redor do cume.",
-        "en": "Continuous volcanic degassing and frequent micro-tremors at Nakadake No. 1 crater with crater rim access restrictions.",
-        "es": "Desgasificación volcánica continua y microtemblores frecuentes en el cráter Nakadake No. 1 con restricciones cerca de la cumbre.",
-        "id": "Pelepasan gas vulkanik terus-menerus dan tremor mikro sering terjadi di kawah Nakadake No. 1 dengan pembatasan akses kawah."
+        "pt-br": "Elevação no tremor vulcânico e desgaseificação contínua na cratera Nakadake No. 1. Restrição de acesso em raio de 1 km por risco de ejeção de blocos.",
+        "en": "Elevated volcanic tremor and continuous degassing at Nakadake Crater No. 1. Access restriction within a 1 km zone due to block ejection hazard.",
+        "es": "Elevación en el temblor volcánico y desgasificación continua en el cráter Nakadake No. 1. Restricción de acceso a 1 km por riesgo de proyección de bloques.",
+        "id": "Peningkatan tremor vulkanik dan pelepasan gas berkelanjutan di Kawah Nakadake No. 1. Pembatasan akses radius 1 km karena bahaya lontaran batu."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "JMA"
     },
     "Sakurajima": {
@@ -146,12 +146,12 @@
       },
       "color": "#e67e22",
       "status": {
-        "pt-br": "Atividade explosiva vulcaniana frequente nas crateras Minamidake e Showa produzindo plumas de cinza e ejeção de blocos balísticos.",
-        "en": "Frequent Vulcanian explosive activity at Minamidake and Showa craters producing ash plumes and ballistic block ejection.",
-        "es": "Frecuente actividad explosiva vulcaniana en los cráteres Minamidake y Showa produciendo plumas de ceniza y proyección de balísticos.",
-        "id": "Aktivitas eksplosif Vulcanian sering terjadi di kawah Minamidake dan Showa yang menghasilkan kolom abu dan lontaran batu."
+        "pt-br": "Erupções explosivas frequentes na cratera Minamidake gerando plumas de cinza a mais de 2.000 metros e ejeção de bombas vulcânicas balísticas.",
+        "en": "Frequent explosive eruptions at Minamidake crater producing ash plumes over 2,000 meters high and casting ballistic volcanic bombs.",
+        "es": "Erupciones explosivas frecuentes en el cráter Minamidake que generan columnas de ceniza a más de 2.000 metros y expulsión de bombas volcánicas balísticas.",
+        "id": "Erupsi eksplosif sering terjadi di kawah Minamidake yang menghasilkan kolom abu lebih dari 2.000 meter dan lontaran bom vulkanik balistik."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "JMA"
     },
     "Semeru": {
@@ -163,12 +163,12 @@
       },
       "color": "#e67e22",
       "status": {
-        "pt-br": "Erupção explosiva e efusiva contínua com emanação de cinzas, avanço de fluxos de lava e emissão de fluxos piroclásticos incandescentes.",
-        "en": "Continuous explosive and effusive eruption with ash emissions, advancing lava flows, and incandescence from pyroclastic flows.",
-        "es": "Erupción explosiva y efusiva continua con emisiones de ceniza, avance de flujos de lava y flujos piroclásticos incandescentes.",
-        "id": "Erupsi eksplosif dan efusif berkelanjutan dengan emisi abu, aliran lava yang maju, dan awan panas guguran."
+        "pt-br": "Atividade eruptiva explosiva e efusiva contínua com fluxos de lava ativos, avalanches de detritos incandescentes e ocasionais fluxos piroclásticos no flanco sudeste.",
+        "en": "Ongoing explosive and effusive eruptive activity with active lava flows, incandescent avalanches, and occasional pyroclastic density currents on the southeastern flank.",
+        "es": "Actividad eruptiva explosiva y efusiva continua con flujos de lava activos, avalanchas incandescentes y ocasionales flujos piroclásticos en el flanco sureste.",
+        "id": "Aktivitas erupsi eksplosif dan efusif berkelanjutan dengan aliran lava aktif, guguran lava pijar, dan awan panas guguran di lidah lava tenggara."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "PVMBG"
     },
     "Lewotolo": {
@@ -180,12 +180,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Erupção estromboliana com efusão de lava restrita ao setor da cratera e emissões explosivas de cinza e gases vulcânicos.",
-        "en": "Strombolian eruption with lava effusion confined to the crater sector and explosive ash and volcanic gas emissions.",
-        "es": "Erupción estromboliana con efusión de lava confinada al sector del cráter y emisiones explosivas de ceniza y gases volcánicos.",
-        "id": "Erupsi Strombolian dengan efusi lava yang terbatas pada sektor kawah serta emisi abu eksplosif dan gas vulkanik."
+        "pt-br": "Explosões estrombolianas de baixa a moderada intensidade emitindo cinzas vulcânicas e derrames efusivos de lava restritos à área da cratera do cume.",
+        "en": "Low to moderate intensity Strombolian explosions emitting volcanic ash and effusive lava flows confined within the summit crater area.",
+        "es": "Explosiones estrombolianas de intensidad baja a moderada que emiten ceniza volcánica y flujos efusivos de lava confinados a la zona del cráter cumbre.",
+        "id": "Erupsi eksplosif Strombolian berintensitas rendah hingga sedang memancarkan abu vulkanik dan aliran lava efusif yang terbatas di area kawah puncak."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "PVMBG"
     },
     "Tambora": {
@@ -197,12 +197,12 @@
       },
       "color": "#2ecc71",
       "status": {
-        "pt-br": "Vulcão calmo com sismicidade e desgaseificação freatomagmática dentro dos níveis de base normais sem sinais de reativação.",
-        "en": "Quiet volcano with seismicity and fumarolic degassing within normal baseline levels and no signs of reactivation.",
-        "es": "Volcán tranquilo con sismicidad y desgasificación fumarólica en niveles normales de base sin signos de reactivación.",
-        "id": "Gunung api tenang dengan seismisitas dan pelepasan gas fumarol dalam tingkat normal tanpa tanda-tanda reaktivasi."
+        "pt-br": "Estado de calma vulcânica. Sismicidade de fundo extremamente baixa e desgaseificação fumarólica fraca e estável dentro da grande caldeira.",
+        "en": "Volcanic quiescent state. Extremely low background seismicity and weak, stable fumarolic degassing inside the massive caldera crater.",
+        "es": "Estado de calma volcánica. Sismicidad de fondo extremadamente baja y desgasificación fumarólica débil y estable dentro de la gran caldera.",
+        "id": "Status vulkanik tenang. Seismisitas latar belakang sangat rendah dan pelepasan gas fumarol lemah serta stabil di dalam kaldera besar."
       },
-      "report_date": "18/11/2026",
+      "report_date": "22/11/2026",
       "source": "PVMBG"
     },
     "Dukono": {
@@ -214,29 +214,29 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Atividade explosiva contínua gerando plumas persistentes de cinza e gases vulcânicos com tremores eruptivos constantes.",
-        "en": "Continuous explosive activity generating persistent ash and volcanic gas plumes accompanied by ongoing eruptive tremors.",
-        "es": "Actividad explosiva continua generando plumas persistentes de ceniza y gases volcánicos con temblores eruptivos constantes.",
-        "id": "Aktivitas eksplosif berkelanjutan menghasilkan kolom abu persisten dan gas vulkanik yang disertai tremor erupsi menerus."
+        "pt-br": "Erupção explosiva contínua caracterizada por emissões diárias e persistentes de colunas de cinza vulcânica que atingem altitudes de até 2 km.",
+        "en": "Continuous explosive eruption characterized by daily, persistent volcanic ash emissions reaching altitudes of up to 2 km above the crater.",
+        "es": "Erupción explosiva continua caracterizada por emisiones diarias y persistentes de columnas de ceniza volcánica que alcanzan altitudes de hasta 2 km.",
+        "id": "Erupsi eksplosif berkelanjutan ditandai dengan emisi abu vulkanik harian yang persisten mencapai ketinggian hingga 2 km di atas kawah."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "PVMBG"
     },
     "Fagradalsfjall": {
       "alert": {
-        "pt-br": "AMARELO",
-        "en": "YELLOW",
-        "es": "AMARILLO",
-        "id": "WASPADA"
+        "pt-br": "VERDE",
+        "en": "GREEN",
+        "es": "VERDE",
+        "id": "NORMAL"
       },
-      "color": "#f1c40f",
+      "color": "#2ecc71",
       "status": {
-        "pt-br": "Desgaseificação vulcânica e sismicidade de intrusão magmática no sistema fissural da península de Reykjanes sem erupção ativa no cone.",
-        "en": "Volcanic degassing and magmatic intrusion seismicity in the Reykjanes peninsula fissure system without active cone eruption.",
-        "es": "Desgasificación volcánica y sismicidad por intrusión magmática en el sistema fisural de Reykjanes sin erupción activa en el cono.",
-        "id": "Pelepasan gas vulkanik dan seismisitas intrusi magmatik di sistem retakan semenanjung Reykjanes tanpa erupsi aktif di kerucut."
+        "pt-br": "Sem atividade efusiva no sistema vulcânico específico de Fagradalsfjall. Sismicidade fraca e arrefecimento dos campos de lava de erupções anteriores.",
+        "en": "No effusive activity in the specific Fagradalsfjall volcanic system. Weak seismicity and cooling of lava fields from previous eruptions.",
+        "es": "Sin actividad efusiva en el sistema volcánico específico de Fagradalsfjall. Sismicidad débil y enfriamiento de los campos de lava de erupciones anteriores.",
+        "id": "Tidak ada aktivitas efusif di sistem vulkanik Fagradalsfjall. Seismisitas lemah dan pendinginan hamparan lava dari erupsi sebelumnya."
       },
-      "report_date": "20/11/2026",
+      "report_date": "22/11/2026",
       "source": "IMO"
     },
     "Katla": {
@@ -248,12 +248,12 @@
       },
       "color": "#2ecc71",
       "status": {
-        "pt-br": "Estado calmo sob a caldeira congelada com sismicidade dentro dos padrões normais de variação sazonal e sem deformação magmática.",
-        "en": "Quiet state beneath ice-covered caldera with seismicity within normal seasonal background patterns and no magmatic deformation.",
-        "es": "Estado tranquilo bajo la caldera helada con sismicidad en patrones normales de fondo estacional y sin deformación magmática.",
-        "id": "Kondisi tenang di bawah kaldera tertutup es dengan seismisitas dalam pola latar belakang musiman normal tanpa deformasi magmatik."
+        "pt-br": "Calma vulcânica sob a geleira Myrdalsjökull. Níveis de sismicidade micro-vulcânica e de deformação do solo dentro dos padrões normais de linha de base.",
+        "en": "Volcanic quiet beneath the Mýrdalsjökull glacier. Micro-seismic activity levels and ground deformation within normal baseline values.",
+        "es": "Calma volcánica bajo el glaciar Mýrdalsjökull. Niveles de sismicidad microvolcánica y deformación del terreno dentro de los patrones normales de base.",
+        "id": "Ketenangan vulkanik di bawah gletser Mýrdalsjökull. Tingkat aktivitas mikroseismik dan deformasi tanah berada dalam kisaran normal."
       },
-      "report_date": "19/11/2026",
+      "report_date": "22/11/2026",
       "source": "IMO"
     },
     "Yellowstone": {
@@ -265,29 +265,29 @@
       },
       "color": "#2ecc71",
       "status": {
-        "pt-br": "Caldeira calma apresentando níveis normais de sismicidade de fundo, atividade hidrotermal geotérmica típica e sem deformação anormal do solo.",
-        "en": "Quiet caldera exhibiting background levels of seismicity, typical geothermal hydrothermal activity, and no abnormal ground deformation.",
-        "es": "Caldera tranquila con niveles normales de sismicidad de fondo, actividad hidrotermal geotérmica típica y sin deformación anormal del suelo.",
-        "id": "Kaldera tenang menunjukkan tingkat seismisitas latar belakang normal, aktivitas hidrotermal hidrotermik khas, dan tanpa deformasi tanah abnormal."
+        "pt-br": "Níveis normais de repouso. Sismicidade de fundo dentro do padrão histórico, acompanhada por deformação habitual da caldeira e atividade hidrotermal estável.",
+        "en": "Normal background quiescent state. Background seismicity within historical norms, accompanied by routine caldera deformation and stable hydrothermal activity.",
+        "es": "Niveles normales de reposo. Sismicidad de fondo dentro del patrón histórico, acompañada por deformación habitual de la caldera y actividad hidrotermal estable.",
+        "id": "Kondisi istirahat latar belakang normal. Seismisitas latar belakang sesuai norma historis, disertai deformasi kaldera rutin dan aktivitas hidrotermal yang stabil."
       },
-      "report_date": "18/11/2026",
-      "source": "USGS"
+      "report_date": "21/11/2026",
+      "source": "USGS / YVO"
     },
     "Krakatau": {
       "alert": {
-        "pt-br": "LARANJA",
-        "en": "ORANGE",
-        "es": "NARANJA",
-        "id": "SIAGA"
+        "pt-br": "AMARELO",
+        "en": "YELLOW",
+        "es": "AMARILLO",
+        "id": "WASPADA"
       },
-      "color": "#e67e22",
+      "color": "#f1c40f",
       "status": {
-        "pt-br": "Erupções explosivas estrombolianas episódicas em Anak Krakatau lançando plumas de cinza e pyroclastos com deformação vulcânica ativa.",
-        "en": "Episodic Strombolian explosive eruptions at Anak Krakatau discharging ash plumes and pyroclasts with active volcanic deformation.",
-        "es": "Erupciones explosivas estrombolianas episódicas en Anak Krakatau expulsando plumas de ceniza y piroclastos con deformación volcánica activa.",
-        "id": "Erupsi eksplosif Strombolian episodik di Anak Krakatau yang menyemburkan kolom abu dan piroklastik serta deformasi vulkanik aktif."
+        "pt-br": "Atividade eruptiva de baixa intensidade no Anak Krakatau com emissões esporádicas de plumas de vapor e cinza e tremores vulcânicos ocasionais.",
+        "en": "Low-intensity eruptive unrest at Anak Krakatau with sporadic steam and ash plume emissions and occasional volcanic tremors.",
+        "es": "Actividad eruptiva de baja intensidad en Anak Krakatau con emisiones esporádicas de plumas de vapor y ceniza y temblores volcánicos ocasionales.",
+        "id": "Aktivitas erupsi berintensitas rendah di Anak Krakatau dengan emisi sporadis kolom uap dan abu serta tremor vulkanik sekilas."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "PVMBG"
     },
     "Spurr": {
@@ -299,29 +299,29 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Sismicidade vulcânica elevada e deformação de solo detectada no cume, mantendo o vulcão sob monitoramento intensivo de agitação magmática.",
-        "en": "Elevated volcanic seismicity and ground deformation detected at summit, keeping volcano under intensive magmatic unrest monitoring.",
-        "es": "Sismicidad volcánica elevada y deformación del suelo detectada en la cumbre, manteniendo el volcán bajo monitoreo intensivo de agitación magmática.",
-        "id": "Seismisitas vulkanik meningkat dan deformasi tanah terdeteksi di puncak, menjaga gunung api dalam pemantauan ketat aktivitas magmatik."
+        "pt-br": "Sismicidade vulcânica acima dos níveis de base e deformação do solo detectada sob o edifício, indicando agitação vulcânica profunda sem erupção imediata.",
+        "en": "Above-background volcanic seismicity and detected ground deformation beneath the edifice, indicating deep volcanic unrest without active surface eruption.",
+        "es": "Sismicidad volcánica por encima de los niveles de base y deformación detectada bajo el edificio, lo que indica agitación volcánica profunda sin erupción inminente.",
+        "id": "Seismisitas vulkanik di atas tingkat normal dan deformasi tanah terdeteksi di bawah gunung, menunjukkan kegelisahan vulkanik dalam tanpa erupsi permukaan."
       },
-      "report_date": "19/11/2026",
-      "source": "USGS"
+      "report_date": "23/11/2026",
+      "source": "AVO / USGS"
     },
     "Santa María": {
       "alert": {
-        "pt-br": "LARANJA",
-        "en": "ORANGE",
-        "es": "NARANJA",
-        "id": "SIAGA"
+        "pt-br": "AMARELO",
+        "en": "YELLOW",
+        "es": "AMARILLO",
+        "id": "WASPADA"
       },
-      "color": "#e67e22",
+      "color": "#f1c40f",
       "status": {
-        "pt-br": "Crescimento contínuo do domo de lava Santiaguito com explosões fracas a moderadas, emissão de cinzas e colapsos de blocos incandescentes.",
-        "en": "Continuous Santiaguito lava dome growth with weak-to-moderate explosions, ash emission, and incandescent block collapses.",
-        "es": "Crecimiento continuo del domo de lava Santiaguito con explosiones débiles a moderadas, emisión de ceniza y colapsos de bloques incandescentes.",
-        "id": "Pertumbuhan kubah lava Santiaguito berlanjut dengan ledakan lemah hingga sedang, emisi abu, dan guguran blok pijar."
+        "pt-br": "Extrusão contínua de lava em blocos no domo Caliente (Santiaguito) acompanhada por explosões fracas a moderadas, degaseificação e incandescência noturna.",
+        "en": "Ongoing block-lava extrusion at the Caliente dome (Santiaguito) accompanied by weak to moderate ash explosions, degassing, and night incandescence.",
+        "es": "Extrusión continua de lava en bloques en el domo Caliente (Santiaguito) acompañada por explosiones débiles a moderadas, desgasificación e incandescencia nocturna.",
+        "id": "Ekstrusi lava blok berkelanjutan di kubah Caliente (Santiaguito) disertai erupsi abu lemah hingga sedang, pelepasan gas, dan pendaran malam hari."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "INSIVUMEH"
     },
     "Bromo": {
@@ -333,12 +333,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação contínua com emissões de vapor e cinza fraca a moderada a partir da cratera ativa acompanhada de tremores contínuos.",
-        "en": "Continuous degassing with weak-to-moderate steam and ash emissions from the active crater accompanied by ongoing tremor.",
-        "es": "Desgasificación continua con emisiones de vapor y ceniza débil a moderada desde el cráter activo acompañada de temblor continuo.",
-        "id": "Pelepasan gas berkelanjutan dengan emisi uap dan abu ringan hingga sedang dari kawah aktif yang disertai tremor menerus."
+        "pt-br": "Desgaseificação fumarólica ativa da cratera principal emitindo plumas brancas a cinzentas, acompanhada por tremor vulcânico contínuo de baixa amplitude.",
+        "en": "Active fumarolic degassing from the main crater producing white-to-gray plumes, accompanied by continuous low-amplitude volcanic tremor.",
+        "es": "Desgasificación fumarólica activa del cráter principal que emite columnas de color blanco a gris, acompañada de temblor volcánico continuo de baja amplitud.",
+        "id": "Pelepasan gas fumarol aktif dari kawah utama menghasilkan kolom putih-kelabu, disertai tremor vulkanik kontinyu beramplitudo rendah."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "PVMBG"
     },
     "Campi Flegrei": {
@@ -350,12 +350,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Inquietude vulcânica persistente por bradiseísmo, elevação contínua do solo, enxames sísmicos frequentes e desgaseificação hidrotermal intensa em Solfatara.",
-        "en": "Persistent volcanic unrest due to bradyseism, ongoing ground uplift, frequent seismic swarms, and intense hydrothermal degassing at Solfatara.",
-        "es": "Inquietud volcánica persistente por bradiseísmo, elevación continua del suelo, enjambres sísmicos frecuentes y desgasificación hidrotermal intensa en Solfatara.",
-        "id": "Kegelisahan vulkanik persisten akibat bradiseisme, pengangkatan tanah terus-menerus, kawanan gempa sering, dan pelepasan gas hidrotermal intensif di Solfatara."
+        "pt-br": "Agitação bradissísmica contínua marcada por enxames sísmicos frequentes de baixa magnitude, elevação persistente do solo e desgaseificação hidrotermal intensa.",
+        "en": "Ongoing bradyseismic unrest characterized by frequent low-magnitude seismic swarms, continuous ground uplift, and intense hydrothermal degassing.",
+        "es": "Agitación bradisisémica continua caracterizada por enjambres sísmicos frecuentes de baja magnitud, elevación continua del terreno y desgasificación hidrotermal intensa.",
+        "id": "Kegelisahan bradiseismik berkelanjutan yang ditandai oleh kawanan gempa magnitudo rendah yang sering, pengangkatan tanah, dan pelepasan gas hidrotermal intens."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "INGV"
     },
     "Svartsengi": {
@@ -367,12 +367,12 @@
       },
       "color": "#e67e22",
       "status": {
-        "pt-br": "Erupção fissural efusiva com derrames de lava ativos e acumulação magmática subterrânea contínua perto de Sundhnúkur.",
-        "en": "Effusive fissure eruption with active lava flows and continuous sub-surface magma accumulation near Sundhnúkur.",
-        "es": "Erupción fisural efusiva con flujos de lava activos y acumulación magmática subterránea continua cerca de Sundhnúkur.",
-        "id": "Erupsi retakan efusif dengan aliran lava aktif dan akumulasi magma bawah tanah berkelanjutan di dekat Sundhnúkur."
+        "pt-br": "Atividade eruptiva efusiva ao longo da fileira de crateras de Sundhnúkur com derrames ativos de lava, intensa desgaseificação e deformação no complexo Svartsengi.",
+        "en": "Active effusive eruptive activity along the Sundhnúkur crater row featuring lava flows, strong degassing, and ground deformation around the Svartsengi complex.",
+        "es": "Actividad eruptiva efusiva a lo largo de la hilera de cráteres de Sundhnúkur con flujos de lava activos, fuerte desgasificación y deformación del terreno.",
+        "id": "Aktivitas erupsi efusif aktif di sepanjang deretan kawah Sundhnúkur dengan aliran lava aktif, pelepasan gas kuat, dan deformasi tanah di kompleks Svartsengi."
       },
-      "report_date": "21/11/2026",
+      "report_date": "23/11/2026",
       "source": "IMO"
     },
     "Tokachi": {
@@ -384,12 +384,12 @@
       },
       "color": "#2ecc71",
       "status": {
-        "pt-br": "Nível de atividade normal de base com atividade fumarólica fraca na cratera 62-II e sismicidade sem anomalias significativas.",
-        "en": "Normal baseline activity level with weak fumarolic activity at crater 62-II and seismicity without significant anomalies.",
-        "es": "Nivel de actividad normal de base con actividad fumarólica débil en el cráter 62-II y sismicidad sin anomalías significativas.",
-        "id": "Tingkat aktivitas latar belakang normal dengan aktivitas fumarol lemah di kawah 62-II dan seismisitas tanpa anomali signifikan."
+        "pt-br": "Nível de fundo normal. Desgaseificação fumarólica fraca na zona da cratera Taisho sem alterações sísmicas ou deformações anômalas no solo.",
+        "en": "Normal background level. Weak fumarolic degassing at the Taisho crater area with no anomalous seismic or ground deformation changes.",
+        "es": "Nivel de fondo normal. Desgasificación fumarólica débil en la zona del cráter Taisho sin cambios sísmicos o deformaciones anómalas del terreno.",
+        "id": "Tingkat latar belakang normal. Pelepasan gas fumarol lemah di area kawah Taisho tanpa perubahan seismik atau deformasi tanah yang anomali."
       },
-      "report_date": "18/11/2026",
+      "report_date": "22/11/2026",
       "source": "JMA"
     },
     "Whakaari / White Island": {
@@ -401,12 +401,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação vulcânica menor com plumas de vapor e cinza fracas e sismicidade em nível moderado de inquietude.",
-        "en": "Minor volcanic degassing with low-level steam and ash plumes and seismicity at moderate unrest levels.",
-        "es": "Desgasificación volcánica menor con plumas de vapor y ceniza débiles y sismicidad en nivel moderado de inquietud.",
-        "id": "Pelepasan gas vulkanik minor dengan kolom uap dan abu ringan serta seismisitas pada tingkat kegelisahan sedang."
+        "pt-br": "Agitação vulcânica moderada com emissões contínuas de vapores e cinzas de baixa altitude e sismicidade vulcânica ligeiramente elevada.",
+        "en": "Moderate volcanic unrest featuring continuous low-level steam and minor ash emissions accompanied by slightly elevated volcanic seismicity.",
+        "es": "Agitación volcánica moderada con emisiones continuas de vapor y ceniza a baja altura y sismicidad volcánica ligeramente elevada.",
+        "id": "Kegelisahan vulkanik sedang dengan emisi uap dan abu ringan tingkat rendah yang berkelanjutan disertai seismisitas vulkanik yang sedikit meningkat."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "GeoNet"
     },
     "Kirishima": {
@@ -418,12 +418,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Inquietude Vulcânica com tremores vulcânicos ocasionais e desgaseificação contínua na cratera Shinmoedake.",
-        "en": "Volcanic unrest with occasional volcanic tremors and continuous degassing around Shinmoedake crater.",
-        "es": "Inquietud volcánica con temblores volcánicos ocasionales y desgasificación continua alrededor del cráter Shinmoedake.",
-        "id": "Kegelisahan vulkanik dengan tremor vulkanik sesekali dan pelepasan gas berkelanjutan di sekitar kawah Shinmoedake."
+        "pt-br": "Sismicidade vulcânica elevada e aumento da desgaseificação fumarólica em Shinmoedake e Iwo-yama. Restrição de aproximação às crateras ativas.",
+        "en": "Elevated volcanic seismicity and increased fumarolic degassing at Shinmoedake and Iwo-yama. Approach restrictions active around summit craters.",
+        "es": "Sismicidad volcánica elevada y aumento de la desgasificación fumarólica en Shinmoedake e Iwo-yama. Restricción de acceso activa en los cráteres.",
+        "id": "Seismisitas vulkanik meningkat dan pelepasan gas fumarol bertambah di Shinmoedake dan Iwo-yama. Pembatasan mendekati kawah aktif diberlakukan."
       },
-      "report_date": "19/11/2026",
+      "report_date": "23/11/2026",
       "source": "JMA"
     },
     "Pacaya": {
@@ -435,12 +435,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação constante de dióxido de enxofre e vapor na cratera Mackenney com explosões estrombolianas de baixa intensidade ocasionais.",
-        "en": "Constant sulfur dioxide and steam degassing at Mackenney crater with occasional low-intensity Strombolian explosions.",
-        "es": "Desgasificación constante de dióxido de azufre y vapor en el cráter Mackenney con explosiones estrombolianas de baja intensidad ocasionales.",
-        "id": "Pelepasan gas sulfur dioksida dan uap konstan di kawah Mackenney dengan ledakan Strombolian intensitas rendah sesekali."
+        "pt-br": "Desgaseificação fumarólica constante de dióxido de enxofre e vapor na cratera Mackenney. Sismicidade fraca de tremor interno sem derrames ativos de lava.",
+        "en": "Constant fumarolic degassing of sulfur dioxide and steam at Mackenney crater. Weak internal tremor seismicity with no active surface lava flows.",
+        "es": "Desgasificación fumarólica constante de dióxido de azufre y vapor en el cráter Mackenney. Sismicidad débil de temblor interno sin flujos activos de lava.",
+        "id": "Pelepasan gas fumarol belerang dioksida dan uap secara konstan di kawah Mackenney. Tremor internal lemah tanpa aliran lava aktif di permukaan."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "INSIVUMEH"
     },
     "Mayon": {
@@ -452,12 +452,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Desgaseificação moderada, brilho noturno fraco na cratera do cume e sismicidade vulcânica de baixo nível sem erupção iminente.",
-        "en": "Moderate degassing, faint crater glow at night, and low-level volcanic seismicity without imminent eruption.",
-        "es": "Desgasificación moderada, débil resplandor nocturno en el cráter y sismicidad volcánica de bajo nivel sin erupción inminente.",
-        "id": "Pelepasan gas sedang, kilauan kawah malam hari yang samar, dan seismisitas vulkanik tingkat rendah tanpa erupsi yang mengancam."
+        "pt-br": "Nível baixo de agitação vulcânica. Desgaseificação moderada no cume, fraca incandescência na cratera e sismicidade magmática ocasional mantida.",
+        "en": "Low level of volcanic unrest. Moderate summit degassing, faint crater incandescence, and occasional magmatic seismicity maintained.",
+        "es": "Nivel bajo de agitación volcánica. Desgasificación moderada en la cumbre, débil incandescencia en el cráter y sismicidad magmática ocasional.",
+        "id": "Tingkat kegelisahan vulkanik rendah. Pelepasan gas puncak sedang, pendaran kawah yang samar, dan seismisitas magmatik sporadis."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "PHIVOLCS"
     },
     "Puracé": {
@@ -469,12 +469,12 @@
       },
       "color": "#f1c40f",
       "status": {
-        "pt-br": "Inquietude sísmica e geoquímica com aumento na emissão de gases vulcânicos e variações no sistema hidrotermal do edifício vulcânico.",
-        "en": "Seismic and geochemical unrest with increased volcanic gas emissions and variations in the hydrothermal system of the volcano.",
-        "es": "Inquietud sísmica y geoquímica con aumento en la emisión de gases volcánicos y variaciones en el sistema hidrotermal del edificio volcánico.",
-        "id": "Kegelisahan seismik dan geokimia dengan peningkatan emisi gas vulkanik serta variasi pada sistem hidrotermal gunung api."
+        "pt-br": "Agitação vulcânica caracterizada por sismicidade associada à fratura de rochas e movimentação de fluidos internos, além de desgaseificação fumarólica anômala.",
+        "en": "Volcanic unrest characterized by seismicity associated with rock fracturing and fluid movement, alongside elevated fumarolic degassing.",
+        "es": "Agitación volcánica caracterizada por sismicidad asociada a la fractura de rocas y movimiento de fluidos internos, además de desgasificación fumarólica anómala.",
+        "id": "Kegelisahan vulkanik ditandai oleh seismisitas yang berhubungan dengan retakan batuan dan pergerakan fluida internal, serta pelepasan gas fumarol anomali."
       },
-      "report_date": "20/11/2026",
+      "report_date": "23/11/2026",
       "source": "SGC"
     }
   }
