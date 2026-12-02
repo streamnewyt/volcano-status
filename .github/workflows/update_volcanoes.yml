@@ -33,3 +33,7 @@ jobs:
           git add volcano-status.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto: Atualizacao diaria de status dos vulcoes [skip ci]" && git push)
 
+      - name: Limpar Cache do jsDelivr
+        run: |
+          sleep 5
+          curl -s "https://purge.jsdelivr.net/gh/streamnewyt/volcano-status@main/volcano-status.json" || true
