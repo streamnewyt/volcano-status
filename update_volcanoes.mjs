@@ -23,7 +23,8 @@ const VOLCANO_LIST = [
     "Whakaari / White Island", "Kirishima", "Pacaya", "Mayon", "Puracé"
 ];
 
-const PROMPT = `Você é um vulcanólogo sênior internacional.
+const TODAY = new Date().toISOString().slice(0, 10);
+const PROMPT = `Você é um vulcanólogo sênior internacional. A data de HOJE é ${TODAY}. Use OBRIGATORIAMENTE a busca na web para obter o boletim oficial MAIS RECENTE disponível de cada vulcão, sem limite de dias; NÃO use memória de treinamento. Se a fonte não publicou nada novo, repita o último boletim dela. report_date deve ser a data real desse boletim, nunca uma data inventada.
 Consulte as fontes oficiais mais recentes (Smithsonian Global Volcanism Program, USGS, INGV, JMA, PVMBG, IMO, CENAPRED, INSIVUMEH, GeoNet, PHIVOLCS, SGC).
 Para os seguintes vulcões:
 ${VOLCANO_LIST.join(', ')}
@@ -80,9 +81,7 @@ async function generateWithFallback() {
                     },
                     body: JSON.stringify({
                         contents: [{ parts: [{ text: PROMPT }] }],
-                        generationConfig: {
-                            responseMimeType: "application/json"
-                        }
+                        tools: [{ google_search: {} }]
                     }),
                     signal: AbortSignal.timeout(120000) // 2 minutos (120s) por tentativa
                 });
@@ -130,7 +129,9 @@ async function run() {
         if (cleaned.startsWith('```json')) cleaned = cleaned.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
         else if (cleaned.startsWith('```')) cleaned = cleaned.replace(/^```\s*/, '').replace(/```$/, '').trim();
 
-        const data = JSON.parse(cleaned);
+        const first = cleaned.indexOf('{'), last = cleaned.lastIndexOf('}');
+        const data = JSON.parse(cleaned.slice(first, last + 1));
+        data.lastUpdated = new Date().toISOString();
         const outputPath = path.resolve('volcano-status.json');
         fs.writeFileSync(outputPath, JSON.stringify(data, null, 2), 'utf-8');
         console.log(`Sucesso final! volcano-status.json atualizado com ${Object.keys(data.volcanoes || {}).length} vulcões.`);
@@ -138,11 +139,9 @@ async function run() {
         console.error("Falha ao atualizar via IA:", err);
         const outputPath = path.resolve('volcano-status.json');
         if (fs.existsSync(outputPath)) {
-            console.log("Aviso: Mantendo o volcano-status.json existente com segurança até a próxima execução.");
-            process.exit(0);
-        } else {
-            process.exit(1);
+            console.log("Mantendo JSON antigo, mas falhando o job para você ser avisado.");
         }
+        process.exit(1);
     }
 }
 
