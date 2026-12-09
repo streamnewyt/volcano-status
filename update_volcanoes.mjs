@@ -24,10 +24,10 @@ const VOLCANO_LIST = [
 ];
 
 const TODAY = new Date().toISOString().slice(0, 10);
-const PROMPT = `Você é um vulcanólogo sênior internacional. A data de HOJE é ${TODAY}. Use OBRIGATORIAMENTE a busca na web para obter o boletim oficial MAIS RECENTE disponível de cada vulcão, sem limite de dias; NÃO use memória de treinamento. Se a fonte não publicou nada novo, repita o último boletim dela. report_date deve ser a data real desse boletim, nunca uma data inventada.
+const buildPrompt = (LIST) => `Você é um vulcanólogo sênior internacional. A data de HOJE é ${TODAY}. Use OBRIGATORIAMENTE a busca na web para obter o boletim oficial MAIS RECENTE disponível de cada vulcão, sem limite de dias; NÃO use memória de treinamento. Se a fonte não publicou nada novo, repita o último boletim dela. report_date deve ser a data real desse boletim, nunca uma data inventada.
 Consulte as fontes oficiais mais recentes (Smithsonian Global Volcanism Program, USGS, INGV, JMA, PVMBG, IMO, CENAPRED, INSIVUMEH, GeoNet, PHIVOLCS, SGC).
 Para os seguintes vulcões:
-${VOLCANO_LIST.join(', ')}
+${LIST.join(", ")}
 
 Retorne ESTRITAMENTE um objeto JSON válido no seguinte formato com suporte multilíngue (pt-br, en, es, id):
 {
@@ -60,12 +60,12 @@ Instruções cruciais de precisão vulcanológica:
 const MODELS_TO_TRY = [
     "gemini-3.6-flash",
     "gemini-3.8-flash",
-    "gemini-2.5-flash",
     "gemini-flash-latest",
-    "gemini-pro-latest"
+    "gemini-pro-latest",
+    "gemini-2.5-flash" // movido para o fim (retorna 404 para contas novas)
 ];
 
-async function generateWithFallback() {
+async function generateWithFallback(PROMPT) {
     for (const model of MODELS_TO_TRY) {
         const MAX_RETRIES = 3;
         for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
@@ -95,7 +95,7 @@ async function generateWithFallback() {
                     }
                 } else {
                     const errText = await res.text();
-                    console.warn(`Modelo ${model} retornou HTTP ${res.status}: ${errText.substring(0, 150)}`);
+                    console.warn(`Modelo ${model} retornou HTTP ${res.status}: ${errText.substring(0, 700)}`);
 
                     // Se o Google estiver sob alta demanda momentânea (HTTP 503), aguarda alguns segundos e tenta novamente
                     if (res.status === 503) {
@@ -121,28 +121,44 @@ async function generateWithFallback() {
     throw new Error("Nenhum modelo da lista respondeu com sucesso.");
 }
 
-async function run() {
-    try {
-        const rawJsonText = await generateWithFallback();
-        
-        let cleaned = rawJsonText.trim();
-        if (cleaned.startsWith('```json')) cleaned = cleaned.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
-        else if (cleaned.startsWith('```')) cleaned = cleaned.replace(/^```\s*/, '').replace(/```$/, '').trim();
 
-        const first = cleaned.indexOf('{'), last = cleaned.lastIndexOf('}');
-        const data = JSON.parse(cleaned.slice(first, last + 1));
-        data.lastUpdated = new Date().toISOString();
-        const outputPath = path.resolve('volcano-status.json');
-        fs.writeFileSync(outputPath, JSON.stringify(data, null, 2), 'utf-8');
-        console.log(`Sucesso final! volcano-status.json atualizado com ${Object.keys(data.volcanoes || {}).length} vulcões.`);
-    } catch (err) {
-        console.error("Falha ao atualizar via IA:", err);
-        const outputPath = path.resolve('volcano-status.json');
-        if (fs.existsSync(outputPath)) {
-            console.log("Mantendo JSON antigo, mas falhando o job para você ser avisado.");
-        }
-        process.exit(1);
+function parseJson(raw) {
+    let c = raw.trim();
+    const a = c.indexOf('{'), b = c.lastIndexOf('}');
+    return JSON.parse(c.slice(a, b + 1));
+}
+
+async function run() {
+    const outputPath = path.resolve('volcano-status.json');
+    let merged = { lastUpdated: '', volcanoes: {} };
+    if (fs.existsSync(outputPath)) {
+        try { merged = JSON.parse(fs.readFileSync(outputPath, 'utf-8')); } catch (e) {}
     }
+    merged.volcanoes = merged.volcanoes || {};
+
+    // Lotes de 7 vulcões. O primeiro lote muda a cada dia: se a cota diária só permitir
+    // poucas chamadas, todos os vulcões ainda são atualizados em rodízio.
+    const BATCH = 7;
+    const batches = [];
+    for (let i = 0; i < VOLCANO_LIST.length; i += BATCH) batches.push(VOLCANO_LIST.slice(i, i + BATCH));
+    const start = Math.floor(Date.now() / 86400000) % batches.length;
+    const order = batches.map((_, i) => batches[(start + i) % batches.length]);
+
+    let ok = 0;
+    for (const list of order) {
+        try {
+            const data = parseJson(await generateWithFallback(buildPrompt(list)));
+            Object.assign(merged.volcanoes, data.volcanoes || {});
+            ok++;
+            fs.writeFileSync(outputPath, JSON.stringify({ ...merged, lastUpdated: new Date().toISOString() }, null, 2), 'utf-8');
+            console.log(`Lote OK (${list.join(', ')})`);
+        } catch (err) {
+            console.error(`Lote falhou (${list.join(', ')}):`, err.message);
+        }
+        await new Promise(r => setTimeout(r, 20000));
+    }
+    console.log(`${ok}/${order.length} lotes atualizados.`);
+    if (ok === 0) process.exit(1);
 }
 
 run();
